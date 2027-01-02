@@ -650,6 +650,8 @@ async function loginUser(){
   await loadCryptoWallet();
   await loadMiners();
   await loadAdminPanel();
+  document.body.classList.add('logged-in');
+document.getElementById('miningRoom').scrollIntoView({behavior:'smooth', block:'start'});
 
   authMessage('Accesso effettuato! Benvenuto su PAXCOIN.');
   gameMessage('Account collegato. Puoi giocare!');
