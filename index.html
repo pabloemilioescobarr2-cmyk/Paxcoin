@@ -5,6 +5,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PAXCOIN - Play • Mine • Earn</title>
+ body:not(.logged-in) main > section:not(#accountPanel),
+body:not(.logged-in) footer {
+  display: none !important;
+}
+
+body:not(.logged-in) #accountPanel {
+  display: block !important;
+  max-width: 500px;
+  margin: 25px auto;
+}
 <style>
 :root{
  --bg:#10152d;--panel:#1b2344;--panel2:#242e58;
