@@ -281,132 +281,83 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
 
 <style>
 #miningRoom{
- background:linear-gradient(180deg,#10152d,#080d20);
+ background:#080d20;
  border:1px solid #7864ff;
  border-radius:20px;
  padding:12px;
  overflow:hidden;
  box-shadow:0 0 30px #7055ff55;
+ color:white;
 }
+
 #miningRoom .room3d{
  position:relative;
- min-height:490px;
- padding:15px 10px 20px;
- border-radius:16px;
+ width:100%;
+ height:520px;
+ border-radius:14px;
  overflow:hidden;
- background:
- radial-gradient(ellipse at 50% 20%,#4856a0 0%,transparent 55%),
- linear-gradient(180deg,#202d59 0%,#111832 65%,#080d1c 100%);
- perspective:900px;
+ background-image:url('mining-room.png');
+ background-size:100% 100%;
+ background-position:center;
+ background-repeat:no-repeat;
 }
-#miningRoom .room3d:before{
- content:"";
- position:absolute;
- inset:0;
- background:
- linear-gradient(90deg,transparent 48%,#8c79ff22 50%,transparent 52%),
- repeating-linear-gradient(0deg,transparent 0 48px,#8b7bff18 49px 50px);
- pointer-events:none;
-}
+
 #miningRoom .room-title{
- position:relative;
+ position:absolute;
+ top:8px;
+ left:0;
+ right:0;
  text-align:center;
- color:#fff;
- text-shadow:0 0 12px #a88cff;
- font-size:23px;
+ color:white;
+ font-size:17px;
  font-weight:bold;
- letter-spacing:2px;
+ text-shadow:0 0 10px #9b65ff,2px 2px 5px #000;
+ z-index:2;
 }
-#miningRoom .room-subtitle{
- position:relative;
- text-align:center;
- color:#c9d2ff;
- font-size:12px;
-}
-#miningRoom .panda-center{
- position:relative;
- text-align:center;
- font-size:65px;
- margin:5px 0 12px;
- filter:drop-shadow(0 0 14px #9a7aff);
-}
-#miningRoom .room-floor{
- position:relative;
- margin:15px -15px -20px;
- height:75px;
- background:
- repeating-linear-gradient(90deg,#5146a855 0 2px,transparent 2px 45px),
- linear-gradient(180deg,#293568,#11162e);
- transform:perspective(220px) rotateX(12deg);
- border-top:2px solid #8174ff;
-}
-#miningRoom .room-shelf{
- position:relative;
- margin:15px 0;
- padding:10px 7px 13px;
- border:2px solid #748aff;
- border-radius:9px;
- background:linear-gradient(180deg,#35477d,#1b2850 80%,#101a37);
- box-shadow:0 8px 0 #080d20,0 0 18px #6578ff77;
- transform:rotateX(3deg);
-}
-#miningRoom .shelf-title{
- text-align:center;
- color:#ffd36a;
- font-weight:bold;
- font-size:12px;
- letter-spacing:2px;
- margin-bottom:10px;
-}
-#miningRoom .mine-slots{
- display:grid;
- grid-template-columns:repeat(5,minmax(0,1fr));
- gap:5px;
-}
+
 #miningRoom .mine-slot{
- min-width:0;
- min-height:85px;
- padding:5px 2px;
+ position:absolute;
+ width:13%;
+ min-height:48px;
+ padding:3px;
  display:flex;
  flex-direction:column;
  align-items:center;
  justify-content:center;
  text-align:center;
- border:1px solid #718bff;
- border-radius:8px;
- background:linear-gradient(145deg,#263a70,#0c1530);
- color:#fff;
- font-size:10px;
- box-shadow:inset 0 0 12px #728aff55,0 0 8px #557aff44;
+ color:white;
+ font-size:8px;
+ font-weight:bold;
  overflow-wrap:anywhere;
+ background:#080d20cc;
+ border:1px solid #a68aff;
+ border-radius:6px;
+ box-shadow:0 0 10px #855aff99;
+ z-index:3;
 }
-#miningRoom .mine-slot:empty:after{
- content:"＋";
- color:#9eafff;
- font-size:26px;
-}
+
 #miningRoom .mine-slot button{
- font-size:9px;
- padding:5px 4px;
- margin:4px 0 0;
+ font-size:8px;
+ padding:4px;
+ margin-top:3px;
+ background:#704cff;
+ color:white;
+ border:1px solid #c1aaff;
+ border-radius:5px;
 }
-#miningRoom .room-panel{
- position:relative;
- margin-top:15px;
- padding:13px;
- border-radius:12px;
- background:linear-gradient(145deg,#222d58,#111a36);
- border:1px solid #596bc0;
-}
-#miningRoom .room-panel h3{
- color:#ffd36a;
- font-size:14px;
-}
-#miningRoom .room-note{
- text-align:center;
- color:#c4caff;
- font-size:12px;
-}
+
+#miningRoom #slot1{left:5%;top:27%}
+#miningRoom #slot2{left:19%;top:27%}
+#miningRoom #slot3{left:33%;top:27%}
+#miningRoom #slot4{left:55%;top:27%}
+#miningRoom #slot5{left:79%;top:27%}
+
+#miningRoom #slot6{left:5%;top:65%}
+#miningRoom #slot7{left:19%;top:65%}
+#miningRoom #slot8{left:33%;top:65%}
+#miningRoom #slot9{left:55%;top:65%}
+#miningRoom #slot10{left:79%;top:65%}
+
 #miningRoom #roomTimer{
  text-align:center;
  padding:15px;
@@ -418,6 +369,20 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
  font-size:20px;
  font-weight:bold;
 }
+
+#miningRoom .room-panel{
+ margin-top:15px;
+ padding:13px;
+ border-radius:12px;
+ background:linear-gradient(145deg,#222d58,#111a36);
+ border:1px solid #596bc0;
+}
+
+#miningRoom .room-panel h3{
+ color:#ffd36a;
+ font-size:14px;
+}
+
 #miningRoom select{
  width:100%;
  padding:12px;
@@ -427,6 +392,17 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
  border:1px solid #7284d8;
  margin:8px 0;
 }
+
+#miningRoom .room-panel button{
+ width:100%;
+ padding:12px;
+ border-radius:9px;
+ background:linear-gradient(90deg,#6550d9,#914aff);
+ color:white;
+ border:1px solid #a99aff;
+ font-weight:bold;
+}
+
 #miningRoom #activateAllMinersBtn{
  display:block;
  width:100%;
@@ -439,44 +415,36 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
  font-size:15px;
  font-weight:bold;
 }
+
 @media(max-width:420px){
- #miningRoom .mine-slot{font-size:8px;min-height:75px}
- #miningRoom .mine-slots{gap:3px}
- #miningRoom .room3d{padding-left:6px;padding-right:6px}
+ #miningRoom .room3d{height:390px}
+ #miningRoom .mine-slot{
+  font-size:7px;
+  min-height:42px;
+  padding:2px;
+ }
+ #miningRoom .mine-slot button{
+  font-size:7px;
+  padding:3px 2px;
+ }
 }
 </style>
 
 <div class="room3d">
 
- <div class="room-title">PAXCOIN MINING ROOM</div>
- <div class="room-subtitle">LA TUA BASE PERSONALE</div>
+ <div class="room-title">🐼 PAXCOIN MINING ROOM</div>
 
- <div class="panda-center">🐼</div>
+ <div class="mine-slot" id="slot1">Posto 1</div>
+ <div class="mine-slot" id="slot2">Posto 2</div>
+ <div class="mine-slot" id="slot3">Posto 3</div>
+ <div class="mine-slot" id="slot4">Posto 4</div>
+ <div class="mine-slot" id="slot5">Posto 5</div>
 
- <div class="room-shelf">
-  <div class="shelf-title">⚡ SCAFFALE SUPERIORE</div>
-  <div class="mine-slots">
-   <div class="mine-slot" id="slot1">＋<br>Posto 1</div>
-   <div class="mine-slot" id="slot2">＋<br>Posto 2</div>
-   <div class="mine-slot" id="slot3">＋<br>Posto 3</div>
-   <div class="mine-slot" id="slot4">＋<br>Posto 4</div>
-   <div class="mine-slot" id="slot5">＋<br>Posto 5</div>
-  </div>
- </div>
-
- <div class="room-shelf">
-  <div class="shelf-title">🚀 SCAFFALE INFERIORE</div>
-  <div class="mine-slots">
-   <div class="mine-slot" id="slot6">＋<br>Posto 6</div>
-   <div class="mine-slot" id="slot7">＋<br>Posto 7</div>
-   <div class="mine-slot" id="slot8">＋<br>Posto 8</div>
-   <div class="mine-slot" id="slot9">＋<br>Posto 9</div>
-   <div class="mine-slot" id="slot10">＋<br>Posto 10</div>
-  </div>
- </div>
-
- <div class="room-note">💜 10 POSTAZIONI MINER DISPONIBILI</div>
- <div class="room-floor"></div>
+ <div class="mine-slot" id="slot6">Posto 6</div>
+ <div class="mine-slot" id="slot7">Posto 7</div>
+ <div class="mine-slot" id="slot8">Posto 8</div>
+ <div class="mine-slot" id="slot9">Posto 9</div>
+ <div class="mine-slot" id="slot10">Posto 10</div>
 
 </div>
 
@@ -494,16 +462,24 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
   <option value="LTC">Litecoin (LTC)</option>
  </select>
 
- <button onclick="changeMiningCoin()">CAMBIA CRIPTOVALUTA</button>
+ <button onclick="changeMiningCoin()">
+ CAMBIA CRIPTOVALUTA
+ </button>
 
- <p id="coinMessage" class="muted">Seleziona la criptovaluta da accumulare.</p>
- <p id="coinTimer" class="muted">Cambio disponibile ogni 12 ore.</p>
+ <p id="coinMessage" class="muted">
+ Seleziona la criptovaluta da accumulare.
+ </p>
+
+ <p id="coinTimer" class="muted">
+ Cambio disponibile ogni 12 ore.
+ </p>
 </div>
 
-<button id="activateAllMinersBtn">⚡ ATTIVA TUTTI I MINER</button>
+<button id="activateAllMinersBtn">
+ ⚡ ATTIVA TUTTI I MINER
+</button>
 
 </section>
-
 
 <footer>© PAXCOIN · Demo in sviluppo · Play • Mine • Earn</footer>
 
