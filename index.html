@@ -596,6 +596,8 @@ async function registerUser(){
   }
 
   if(data.session){
+   document.body.classList.add('logged-in');
+document.getElementById('miningRoom').scrollIntoView({behavior:'smooth', block:'start'});
    await loadProfile();
    authMessage('Registrazione completata!');
   }else{
