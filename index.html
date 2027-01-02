@@ -66,6 +66,16 @@ input{
 .symbol{font-size:25px}
 .price{color:var(--gold);font-weight:bold;margin:10px 0}
 footer{text-align:center;padding:22px;color:var(--muted);font-size:12px}
+ body:not(.logged-in) main > section:not(#accountPanel),
+body:not(.logged-in) footer {
+  display: none !important;
+}
+
+body:not(.logged-in) #accountPanel {
+  display: block !important;
+  max-width: 500px;
+  margin: 25px auto;
+}
 </style>
 </head>
 <body>
